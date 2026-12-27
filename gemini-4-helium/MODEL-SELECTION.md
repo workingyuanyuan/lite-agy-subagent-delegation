@@ -122,4 +122,25 @@
 | Frontier Code 2.0 | 0.63 | 1.11 | 1.24 | 2.17 | 4.38 | 4.49 | 0.69 | 1.34 |
 | AutomationBench 1.5 | — | 0.52 | 0.83 | 0.75 | 1.25 | 2.90 | — | 0.56 |
 
+### AGY 內建 Opus 5.5 的分數（2026-12-26 資料版）
+
+來源：[FM-DCC](https://yuanaruru.com/Frontier-Model-Doh-Choo-choo/)（使用者的排行榜網站，彙整各家公開 benchmark；每個 effort 的原始分數在 [`data/dashboard-v2.json`](https://yuanaruru.com/Frontier-Model-Doh-Choo-choo/data/dashboard-v2.json)）。上方 Gemini 與 GPT 的分數與該站 12/26 資料版逐項核對一致，之後更新分數以該站為準。
+
+| Benchmark | Opus 5.5 · low | Opus 5.5 · medium | Neon · medium（對照） | Carbon · medium（對照） |
+| --- | --- | --- | --- | --- |
+| AA Intelligence Index v5.1.1 | 31.8 | 44.7 | 50.5 | 53.5 |
+| AA-Briefcase | 42.5 | 57.0 | 53.2 | 62.3 |
+| AA-Omniscience | 63.3 | 63.9 | 57.9 | 48.9 |
+| ARC-AGI-2 | 70.1 | 87.5 | 93.8 | 94.2 |
+| AutomationBench 1.5 | 11.0 | 15.0 | 45.0 | 37.0 |
+| Frontier Code 2.0 | 14.8 | 31.4 | 38.2 | 40.9 |
+| FrontierPhysics | 5.6 | 15.5 | 12.0 | 15.6 |
+| GDP.pdf | 32.8 | 39.8 | 43.2 | 38.0 |
+| HLE-Diamond | 41.7 | 51.4 | 63.6 | 67.4 |
+| Terminal-Bench 4.1 | 31.3 | 53.0 | 55.1 | 61.6 |
+| Terminal-Bench-Science 0.1 | 24.3 | 43.3 | 54.8 | 62.4 |
+| 每題成本（AA Intelligence Index，美元） | 1.16 | 2.91 | 2.18 | 7.45 |
+
+Opus 5.5 low 除了 AA-Omniscience（知識正確率）領先兩個 Gemini 模型，其餘都明顯落後，也比自己的 medium 低一大截。它在 `advisor-agy` 的價值是不同家族的觀點和獨立的額度池，不是能力更強。effort 是否由 low 升回 medium 待使用者決定。
+
 Claude 模型（Opus 5.6、Sonnet 5.6、Fable 5.2）完整分數快照見 Claude Code 版的 [`claude-opus-5-6/MODEL-SELECTION.md`](https://github.com/workingyuanyuan/lite-claude-subagent-delegation/blob/main/claude-opus-5-6/MODEL-SELECTION.md)。
