@@ -141,6 +141,6 @@
 | Terminal-Bench-Science 0.1 | 24.3 | 43.3 | 54.8 | 62.4 |
 | 每題成本（AA Intelligence Index，美元） | 1.16 | 2.91 | 2.18 | 7.45 |
 
-Opus 5.5 low 除了 AA-Omniscience（知識正確率）領先兩個 Gemini 模型，其餘都明顯落後，也比自己的 medium 低一大截。它在 `advisor-agy` 的價值是不同家族的觀點和獨立的額度池，不是能力更強。effort 是否由 low 升回 medium 待使用者決定。
+Opus 5.5 low 除了 AA-Omniscience（知識正確率）領先兩個 Gemini 模型，其餘都明顯落後，也比自己的 medium 低一大截。它在 `advisor-agy` 的價值是不同家族的觀點和獨立的額度池，不是能力更強。主代理看到分數後建議升回 medium，使用者決定維持 low（2026-12-27）。
 
 Claude 模型（Opus 5.6、Sonnet 5.6、Fable 5.2）完整分數快照見 Claude Code 版的 [`claude-opus-5-6/MODEL-SELECTION.md`](https://github.com/workingyuanyuan/lite-claude-subagent-delegation/blob/main/claude-opus-5-6/MODEL-SELECTION.md)。
